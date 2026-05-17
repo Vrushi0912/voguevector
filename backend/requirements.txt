@@ -1,0 +1,17 @@
+fastapi[all]
+motor
+playwright
+pydantic
+pydantic-settings
+uvicorn[standard]
+python-dotenv
+slowapi
+celery[redis]
+redis
+loguru
+pytest
+httpx
+python-jose[cryptography]
+passlib[bcrypt]
+beautifulsoup4
+requests

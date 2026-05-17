@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-background: #050508;
+  --color-surface: #0D0D18;
+  --color-surface-2: #12121F;
+  --color-border: rgba(255,255,255,0.07);
+  --color-primary: #E2E8F0;
+  --color-secondary: #94A3B8;
+  --color-accent-violet: #8B5CF6;
+  --color-accent-cyan: #06B6D4;
+  --color-accent-rose: #F43F5E;
+  --color-accent-amber: #F59E0B;
+  --color-amazon: #FF9900;
+  --color-flipkart: #2874F0;
+  --color-myntra: #FF3F6C;
+  --color-ajio: #00A650;
+  --color-meesho: #F43397;
+  --color-puma: #FFCC00;
+  --color-nike: #F5F5F5;
+  --color-adidas: #000000;
+}
+
+:root {
+  --background: #050508;
+  --foreground: #e2e8f0;
+  --glow-violet: rgba(139, 92, 246, 0.25);
+  --glow-cyan: rgba(6, 182, 212, 0.2);
+  color-scheme: dark;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Inter', 'Space Grotesk', system-ui, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── Scrollbar ─────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #0a0a12; }
+::-webkit-scrollbar-thumb { background: #1e1e35; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #2d2d50; }
+
+/* ─── Selection ─────────────────────────────────────────────────── */
+::selection { background: rgba(139,92,246,0.35); color: #fff; }
+
+/* ─── Gradient Text ─────────────────────────────────────────────── */
+.gradient-text-primary {
+  background: linear-gradient(135deg, #a78bfa, #38bdf8, #e879f9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-gold {
+  background: linear-gradient(135deg, #f59e0b, #fde68a, #d97706);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ─── Glass Cards ────────────────────────────────────────────────── */
+.glass-card {
+  background: rgba(13, 13, 24, 0.7);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 20px;
+}
+
+.glass-card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.glass-card-hover:hover {
+  background: rgba(20, 20, 35, 0.85);
+  border-color: rgba(139, 92, 246, 0.25);
+  box-shadow: 0 0 40px rgba(139, 92, 246, 0.12), 0 20px 60px rgba(0,0,0,0.4);
+  transform: translateY(-4px);
+}
+
+/* ─── Neon Glow ──────────────────────────────────────────────────── */
+.neon-violet { box-shadow: 0 0 20px rgba(139,92,246,0.4), 0 0 60px rgba(139,92,246,0.15); }
+.neon-cyan   { box-shadow: 0 0 20px rgba(6,182,212,0.4), 0 0 60px rgba(6,182,212,0.15); }
+.neon-rose   { box-shadow: 0 0 20px rgba(244,63,94,0.4), 0 0 60px rgba(244,63,94,0.15); }
+
+/* ─── Mesh Gradient Background ───────────────────────────────────── */
+.mesh-bg {
+  background:
+    radial-gradient(ellipse 80% 50% at 20% 20%, rgba(88,28,220,0.15) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 80% 80%, rgba(6,182,212,0.10) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 60% at 50% 100%, rgba(139,92,246,0.08) 0%, transparent 60%),
+    #050508;
+}
+
+/* ─── Platform Badges ────────────────────────────────────────────── */
+.badge-amazon  { background: rgba(255,153,0,0.12); color: #ffaa33; border: 1px solid rgba(255,153,0,0.2); }
+.badge-flipkart{ background: rgba(40,116,240,0.12); color: #5599ff; border: 1px solid rgba(40,116,240,0.2); }
+.badge-myntra  { background: rgba(255,63,108,0.12); color: #ff6b95; border: 1px solid rgba(255,63,108,0.2); }
+.badge-ajio    { background: rgba(0,166,80,0.12); color: #33cc77; border: 1px solid rgba(0,166,80,0.2); }
+.badge-meesho  { background: rgba(244,51,151,0.12); color: #f472b6; border: 1px solid rgba(244,51,151,0.2); }
+.badge-puma    { background: rgba(255,204,0,0.12); color: #ffcc00; border: 1px solid rgba(255,204,0,0.2); }
+.badge-nike    { background: rgba(245,245,245,0.10); color: #e0e0e0; border: 1px solid rgba(245,245,245,0.15); }
+.badge-adidas  { background: rgba(255,255,255,0.08); color: #cccccc; border: 1px solid rgba(255,255,255,0.12); }
+.badge-default { background: rgba(139,92,246,0.12); color: #a78bfa; border: 1px solid rgba(139,92,246,0.2); }
+
+/* ─── Animations ─────────────────────────────────────────────────── */
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  33%       { transform: translateY(-14px) rotate(2deg); }
+  66%       { transform: translateY(-7px) rotate(-1deg); }
+}
+
+@keyframes blob-drift {
+  0%,100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+  25%     { border-radius: 40% 60% 70% 30% / 40% 70% 30% 60%; }
+  50%     { border-radius: 30% 70% 40% 60% / 50% 40% 60% 50%; }
+  75%     { border-radius: 70% 30% 60% 40% / 30% 60% 40% 70%; }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -1000px 0; }
+  100% { background-position: 1000px 0; }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 15px rgba(139,92,246,0.3); }
+  50%       { box-shadow: 0 0 35px rgba(139,92,246,0.6), 0 0 70px rgba(139,92,246,0.2); }
+}
+
+@keyframes scan-line {
+  0%   { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+
+@keyframes price-tick {
+  0%, 90%, 100% { transform: translateY(0); }
+  95%           { transform: translateY(-4px); }
+}
+
+.animate-float        { animation: float-slow 6s ease-in-out infinite; }
+.animate-blob         { animation: blob-drift 8s ease-in-out infinite; }
+.animate-pulse-glow   { animation: pulse-glow 2s ease-in-out infinite; }
+.animate-price-tick   { animation: price-tick 3s ease-in-out infinite; }
+
+/* ─── Skeleton Loader ────────────────────────────────────────────── */
+.skeleton {
+  background: linear-gradient(90deg, #14142a 25%, #1e1e38 50%, #14142a 75%);
+  background-size: 1000px 100%;
+  animation: shimmer 2s infinite linear;
+  border-radius: 8px;
+}
+
+/* ─── Range Slider ───────────────────────────────────────────────── */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  background: #1e1e35;
+  border-radius: 2px;
+  outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  background: linear-gradient(135deg, #8b5cf6, #06b6d4);
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(139,92,246,0.5);
+  transition: all 0.2s;
+}
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 20px rgba(139,92,246,0.8);
+}
+
+/* ─── AI Score Ring ──────────────────────────────────────────────── */
+.ai-score-ring {
+  background: conic-gradient(#8b5cf6 var(--score-pct, 85%), #1e1e35 0);
+  border-radius: 50%;
+  padding: 3px;
+}
+
+/* ─── CTA Button ─────────────────────────────────────────────────── */
+.btn-primary {
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+  color: white;
+  font-weight: 700;
+  border-radius: 12px;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+.btn-primary::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #8b5cf6, #38bdf8);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.btn-primary:hover::before { opacity: 1; }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 35px rgba(124,58,237,0.45); }
+
+/* ─── Custom Checkbox ────────────────────────────────────────────── */
+.custom-checkbox {
+  accent-color: #8b5cf6;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* ─── Price Range Track ──────────────────────────────────────────── */
+.price-track {
+  background: linear-gradient(to right, #8b5cf6, #06b6d4);
+  height: 4px;
+  border-radius: 2px;
+}
+
+/* ─── Tooltip ────────────────────────────────────────────────────── */
+.tooltip {
+  position: relative;
+}
+.tooltip:hover::after {
+  content: attr(data-tip);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: #1e1e35;
+  color: #e2e8f0;
+  font-size: 12px;
+  white-space: nowrap;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.1);
+  pointer-events: none;
+  z-index: 100;
+}
+
+/* ─── No-JS Fallback ─────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

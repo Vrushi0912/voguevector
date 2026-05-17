@@ -1,0 +1,61 @@
+# Python Virtual Environments
+backend/venv/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node.js
+frontend/node_modules/
+node_modules/
+frontend/.next/
+.next/
+frontend/out/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# Environment variables
+backend/.env
+frontend/.env.local
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# Scraper Dumps & Test Files
+backend/*_dump.html
+backend/flipkart_item.html
+backend/api_out.txt
+backend/api_test_results.json
+backend/test_results_v2.json
+backend/test_v3.json
+flipkart_mobiles.txt
+flipkart_output.txt
+flipkart_output_shoes.txt
+*.html
+*.txt
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+!next.config.ts
+!eslint.config.mjs
+!postcss.config.mjs
+!requirements.txt
+
+# Operating System & IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
